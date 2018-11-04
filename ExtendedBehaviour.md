@@ -36,6 +36,8 @@ public void Printf(...)
 
 ## Example usage
 ```C#
+using UnityEngine;
+using UModules;
 public class CoolScript : ExtendedBehaviour
 {
     public override void Initialize()
