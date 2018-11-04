@@ -1,4 +1,4 @@
-# `UModules::Basic` Documentation
+# [`UModules::Basic`](Home) Documentation
 ### Table of contents
 
 **Behaviours**
