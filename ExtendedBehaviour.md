@@ -1,4 +1,4 @@
-# `UModules::Basic` ExtendedBehaviour
+# [`UModules::Basic`](Home) ExtendedBehaviour
 > Basic usability extensions to MonoBehaviour
 
 ## Fields
