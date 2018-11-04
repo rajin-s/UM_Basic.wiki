@@ -5,7 +5,7 @@
 ```C#
 private Transform _transform
 ```
-> Redefined transform property to get Transform component on first reference, then return cached value
+> Cached Transform component, if it has been gotten yet
 ---
 ```C#
 new public Transform transform
