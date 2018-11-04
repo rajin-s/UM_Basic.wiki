@@ -1,6 +1,5 @@
 # `UModules::Basic` ExtendedBehaviour
-
-### Basic usability extensions to MonoBehaviour
+> Basic usability extensions to MonoBehaviour
 
 ## Fields
 ```C#
