@@ -1,1 +1,22 @@
-Welcome to the UM_Basic wiki!
+# `UModules::Basic` Documentation
+### Table of contents
+
+**Behaviours**
+* `ExtendedBehaviour`
+
+**Data Asset Types**
+* `CurveAsset`
+* `FloatAsset`
+* `LayerMaskAsset`
+
+**Additional Asset Types**
+* `GlobalEventAsset`
+
+**Attributes**
+* `Button`
+* `ReadOnly`
+* `OnlyShowIf`
+* `DontShowIf`
+
+**Data Structures**
+* `Reference<T>`
