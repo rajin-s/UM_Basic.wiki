@@ -2,7 +2,7 @@
 ### Table of contents
 
 **Behaviours**
-* `ExtendedBehaviour`
+* [`ExtendedBehaviour`](ExtendedBehaviour)
 
 **Data Asset Types**
 * `CurveAsset`
