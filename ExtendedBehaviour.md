@@ -33,3 +33,20 @@ public void Printf(...)
 | ----------| -- |
 | `string format` | Message string, including format placeholders `{0}`, `{1}`, etc. |
 |`params object[] args` | Objects that get passed to `string.Format` |
+
+## Example usage
+```C#
+public class CoolScript : ExtendedBehaviour
+{
+    public override void Initialize()
+    {
+        // Initialize is called on Awake
+        Printf("{0} just initialized!", name);
+    }
+    public void Update()
+    {
+        // transform only calls GetComponent on the first access!
+        transform.position += Vector2.right * Time.deltaTime;
+    }
+}
+```
