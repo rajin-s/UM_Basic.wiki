@@ -1,4 +1,4 @@
-# [UModules::`Basic`](Home) CurveAsset
+# [`UModules::Basic`](Home) CurveAsset
 _UModules.CurveAsset_
 > Reusable asset to hold spline curve data using a Unity AnimationCurve
 

@@ -1,4 +1,4 @@
-# [UModules::`Basic`](Home) GlobalEventAsset
+# [`UModules::Basic`](Home) GlobalEventAsset
 _UModules.GlobalEventAsset_
 > A reusable asset representing a single communication channel.
 Behaviours can subscribe to a global event with some callback, or notify all subscribers to execute those callbacks.

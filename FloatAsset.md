@@ -1,4 +1,4 @@
-# [UModules::`Basic`](Home) FloatAsset
+# [`UModules::Basic`](Home) FloatAsset
 _UModules.FloatAsset_
 > Reusable asset to hold a single floating point number.
 Many behaviors can share a reference to this number, thus it can be changed in just one location to affect anything referencing it.

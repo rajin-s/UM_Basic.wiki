@@ -1,6 +1,6 @@
-# [UModules::`Basic`](Home) Reference<T>
+# [`UModules::Basic`](Home) Reference<T>
 _UModules.Reference<T>_
-> Generic class for storing a single value in a referenceable structure
+> Generic class for storing a single value in a referencable structure
 
 ## Fields
 ```C#

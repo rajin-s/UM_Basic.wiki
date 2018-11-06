@@ -1,4 +1,4 @@
-# [UModules::`Basic`](Home) ButtonAttribute
+# [`UModules::Basic`](Home) ButtonAttribute
 _UModules.ButtonAttribute_
 > Attribute to create a simple button that calls a method through SendMessage
 

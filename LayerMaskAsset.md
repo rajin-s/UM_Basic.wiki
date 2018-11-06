@@ -1,4 +1,4 @@
-# [UModules::`Basic`](Home) LayerMaskAsset
+# [`UModules::Basic`](Home) LayerMaskAsset
 _UModules.LayerMaskAsset_
 > Reusable asset to hold a static layer mask.
 Many behaviors can share a reference to this mask, thus it can be changed in just one location to affect anything referencing it.
