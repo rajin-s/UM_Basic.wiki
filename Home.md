@@ -13,10 +13,10 @@
 * [`GlobalEventAsset`](GlobalEventAsset)
 
 **Attributes**
-* [`Button`](Button)
-* [`ReadOnly`](ReadOnly)
-* [`OnlyShowIf`](OnlyShowIf)
-* [`DontShowIf`](DontShowIf)
+* [`Button`](ButtonAttribute)
+* [`ReadOnly`](ReadOnlyAttribute)
+* [`OnlyShowIf`](OnlyShowIfAttribute)
+* [`DontShowIf`](DontShowIfAttribute)
 
 **Data Structures**
 * [`Reference<T>`](Reference)
