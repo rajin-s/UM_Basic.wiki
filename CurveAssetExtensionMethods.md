@@ -4,7 +4,7 @@ _UModules.CurveAssetExtensionMethods_
 
 ## Methods
 ```C#
-T? RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Single,System.Single,System.Action{System.Single},System.Action,System.Action)
+public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Single,System.Single,System.Action{System.Single},System.Action,System.Action)
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
@@ -19,7 +19,7 @@ T? RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Single,System.S
 | `Action() onEnd` | Action run after curve evaluation finishes |
 ---
 ```C#
-T? RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Single,System.Single,System.Action{System.Single})
+public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Single,System.Single,System.Action{System.Single})
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
@@ -32,7 +32,7 @@ T? RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Single,System.S
 | `Action(float) callback` | Callback action that takes an input float value |
 ---
 ```C#
-T? RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Action{System.Single},System.Action,System.Action)
+public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Action{System.Single},System.Action,System.Action)
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
@@ -45,7 +45,7 @@ T? RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Action{System.S
 | `Action() onEnd` | Action run after curve evaluation finishes |
 ---
 ```C#
-T? RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Action{System.Single})
+public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Action{System.Single})
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
