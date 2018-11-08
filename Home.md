@@ -20,3 +20,7 @@
 
 **Data Structures**
 * [`Reference<T>`](Reference)
+
+**Extension Methods**
+* [`LayerMaskExtensionMethods`](LayerMaskExtensionMethods)
+* [`CurveAssetExtensionMethods`](CurveAssetExtensionMethods)
