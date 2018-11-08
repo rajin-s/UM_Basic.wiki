@@ -5,24 +5,26 @@ Many behaviors can share a reference to this mask, thus it can be changed in jus
 
 ## Fields
 ```C#
-T? value
+private LayerMask value
 ```
 > The stored layer mask
 
 ## Methods
 ```C#
-T? Test(System.Int32)
+public bool Test(System.Int32)
 ```
 > Test if a given layer is contained within the mask
 
 | parameters |    |
 | ---------- | -- |
-| `T? layer` | The subject layer || _returns_ | True if the layer is contained in the mask, false otherwise |---
+| `int layer` | The subject layer |
+| _returns_ | True if the layer is contained in the mask, false otherwise |
+---
 ```C#
-T? op_Implicit(UModules.LayerMaskAsset)~UnityEngine.LayerMask
+public static op_Implicit(UModules.LayerMaskAsset)~UnityEngine.LayerMask
 ```
 > Implicitly convert a LayerMaskAsset to a LayerMask
 
 | parameters |    |
 | ---------- | -- |
-| `T? layerMaskAsset` |  |
+| `LayerMaskAsset layerMaskAsset` |  |

@@ -6,32 +6,34 @@ Also supports being set during a play session while retaining its original value
 
 ## Fields
 ```C#
-T? value
+private float value
 ```
 > The original stored value
 
 ---
 ```C#
-T? overrideValue
+private float? overrideValue
 ```
 > The value to use after calling Set
 
 ## Methods
 ```C#
-T? Set(System.Single)
+public float Set(System.Single)
 ```
 > Override the value set in editor with a new value.
 (Setting value directly changes the serialized object, Set will only change the object's value for a single session.)
 
 | parameters |    |
 | ---------- | -- |
-| `T? newValue` | Override value to store || _returns_ |  |---
+| `float newValue` | Override value to store |
+| _returns_ | The new value |
+---
 ```C#
-T? op_Implicit(UModules.FloatAsset)~System.Single
+public static op_Implicit(UModules.FloatAsset)~System.Single
 ```
 > Implicitly convert a FloatAsset to a float.
 Uses the override value created by Set if it exists, otherwise just the base stored value.
 
 | parameters |    |
 | ---------- | -- |
-| `T? floatAsset` | The asset to convert |
+| `FloatAsset floatAsset` | The asset to convert |

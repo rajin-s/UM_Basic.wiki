@@ -4,21 +4,23 @@ _UModules.Reference<T>_
 
 ## Fields
 ```C#
-T? value
+private T value
 ```
 > The stored value
 
 ## Methods
 ```C#
-T? Set(`0)
+public T Set(`0)
 ```
 > Set the stored value
 
 | parameters |    |
 | ---------- | -- |
-| `T? newValue` | The new value to store || _returns_ | The new value |---
+| `T? newValue` | The new value to store |
+| _returns_ | The new value |
+---
 ```C#
-T? op_Implicit(UModules.Reference{`0})~`0
+public static T op_Implicit(UModules.Reference{`0})~`0
 ```
 > Implicitly convert a Reference object into its stored value
 

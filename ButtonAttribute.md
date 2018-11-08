@@ -4,19 +4,19 @@ _UModules.ButtonAttribute_
 
 ## Fields
 ```C#
-T? methodName
+public string methodName
 ```
 > The name of the method to call
 
 ---
 ```C#
-T? displayName
+public string displayName
 ```
 > The text to display on the button in the inspector
 
 ---
 ```C#
-T? groupHorizontal
+public bool groupHorizontal
 ```
 > Should the button be grouped on the same line as the property it's attached to?
 
@@ -28,4 +28,4 @@ T? Invoke(UnityEngine.MonoBehaviour)
 
 | parameters |    |
 | ---------- | -- |
-| `T? target` | The MonoBehaviour to send the message to |
+| `MonoBehaviour target` | The MonoBehaviour to send the message to |

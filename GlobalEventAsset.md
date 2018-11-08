@@ -5,54 +5,58 @@ Behaviours can subscribe to a global event with some callback, or notify all sub
 
 ## Fields
 ```C#
-T? sendWithObject
+private Action(object) sendWithObject
 ```
 > Callbacks to execute that take an input parameter
 
 ---
 ```C#
-T? sendWithoutObject
+private Action() sendWithoutObject
 ```
 > Callbacks to execute that don't take any input parameters
 
 ## Methods
 ```C#
-T? Subscribe(System.Action{System.Object})
+public void Subscribe(System.Action{System.Object})
 ```
 > Subscribe to the event with a callback that takes an input parameter
 
 | parameters |    |
 | ---------- | -- |
-| `T? receiverCallback` | The method to be executed when the event is sent |---
+| `Action(object) receiverCallback` | The method to be executed when the event is sent |
+---
 ```C#
-T? Unsubscribe(System.Action{System.Object})
+public void Unsubscribe(System.Action{System.Object})
 ```
 > Unsubscribe a callback that takes an input parameter from the event
 
 | parameters |    |
 | ---------- | -- |
-| `T? receiverCallback` | The method to no longer be executed when the event is sent |---
+| `Action(object) receiverCallback` | The method to no longer be executed when the event is sent |
+---
 ```C#
-T? Subscribe(System.Action)
+public void Subscribe(System.Action)
 ```
 > Subscribe to the event with a callback that doesn't take an input parameter
 
 | parameters |    |
 | ---------- | -- |
-| `T? receiverCallback` | The method to be executed when the event is sent |---
+| `Action() receiverCallback` | The method to be executed when the event is sent |
+---
 ```C#
-T? Unsubscribe(System.Action)
+public void Unsubscribe(System.Action)
 ```
 > Unsubscribe a callback that doesn't take an input parameter from the event
 
 | parameters |    |
 | ---------- | -- |
-| `T? receiverCallback` | The method to no longer be executed when the event is sent |---
+| `Action() receiverCallback` | The method to no longer be executed when the event is sent |
+---
 ```C#
-T? Send(System.Object)
+public void Send(System.Object)
 ```
 > Send the event to execute registered callbacks
 
 | parameters |    |
 | ---------- | -- |
-| `T? content` | Optional input parameter to send to subscribers that expect some input |
+| `object content` | Optional input parameter to send to subscribers that expect some input |

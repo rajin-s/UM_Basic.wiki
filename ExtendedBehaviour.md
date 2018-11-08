@@ -4,36 +4,36 @@ _UModules.ExtendedBehaviour_
 
 ## Fields
 ```C#
-T? _transform
+private Transform _transform
 ```
 > Cached Transform component, if it has been gotten yet
 
 ---
 ```C#
-T? transform
+new public Transform transform
 ```
 > Redefined transform property to get Transform component on first reference, then return cached value
 
 ## Methods
 ```C#
-T? Initialize()
+public virtual void Initialize()
 ```
 > Child classes can implement initialization here
 
 ---
 ```C#
-T? Awake()
+protected void Awake()
 ```
 > Call initialize on Awake
 
 ---
 ```C#
-T? Printf(System.String,System.Object[])
+public void Printf(System.String,System.Object[])
 ```
 > Debug log function that automatically formats output.
 Adds class name to start of message, and caller name on second line
 
 | parameters |    |
 | ---------- | -- |
-| `T? format` |  |
-| `T? args` |  |
+| `string format` |  |
+| `params object[] args` |  |
