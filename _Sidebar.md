@@ -1,5 +1,3 @@
-# [`UModules::Basic`](Home) Documentation
-
 **Behaviours**
 * [`ExtendedBehaviour`](ExtendedBehaviour)
 
