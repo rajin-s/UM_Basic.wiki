@@ -51,8 +51,7 @@ public float Evaluate(System.Single)
 ```
 > Call Evaluate using the default scale and duration values
 
-> _see: CurveAsset.Evaluate(System.Single,System.Single,System.Single)
-_| parameters |    |
+| parameters |    |
 | ---------- | -- |
 | `float t` | Input time |
 | _returns_ | scale * curve(t / duration) |
@@ -75,8 +74,7 @@ public float EvaluateUnclamped(System.Single)
 ```
 > Call EvaluateUnclamped using the default scale and duration values
 
-> _see: CurveAsset.EvaluateUnclamped(System.Single,System.Single,System.Single)
-_| parameters |    |
+| parameters |    |
 | ---------- | -- |
 | `float t` | Input time |
 | _returns_ | scale * curve(t / duration) |
@@ -100,8 +98,7 @@ T? Run(System.Single,System.Single,System.Action{System.Single})
 ```
 > Generate a coroutine that can be run on a MonoBehaviour to evaluate a callback with the curve's value over time
 
-> _see: CurveAsset.Run(System.Single,System.Single,System.Action{System.Single},System.Action,System.Action)
-_| parameters |    |
+| parameters |    |
 | ---------- | -- |
 | `float duration` | Inverse scale factor for input time |
 | `float scale` | Scale factor for curve value |
@@ -113,8 +110,7 @@ T? Run(System.Action{System.Single},System.Action,System.Action)
 ```
 > Generate a coroutine that can be run on a MonoBehaviour to evaluate a callback with the curve's value over time, with added actions called before and after evaluation
 
-> _see: CurveAsset.Run(System.Single,System.Single,System.Action{System.Single},System.Action,System.Action)
-_| parameters |    |
+| parameters |    |
 | ---------- | -- |
 | `Action(float) callback` | Callback action that takes an input float value |
 | `Action() onStart` | Action run before curve evaluation begins |
@@ -126,8 +122,7 @@ T? Run(System.Action{System.Single})
 ```
 > Generate a coroutine that can be run on a MonoBehaviour to evaluate a callback with the curve's value over time
 
-> _see: CurveAsset.Run(System.Single,System.Single,System.Action{System.Single},System.Action,System.Action)
-_| parameters |    |
+| parameters |    |
 | ---------- | -- |
 | `float callback` | Callback action that takes an input float value |
 | _returns_ | The generated routine |

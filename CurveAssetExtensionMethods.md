@@ -2,15 +2,13 @@
 _UModules.CurveAssetExtensionMethods_
 > Extension method container for existing classes to work nicely with Curve Assets
 
-> _see: CurveAsset
-_## Methods
+## Methods
 ```C#
 public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Single,System.Single,System.Action{System.Single},System.Action,System.Action)
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
-> _see: CurveAsset.Run(System.Single,System.Single,System.Action{System.Single},System.Action,System.Action)
-_| parameters |    |
+| parameters |    |
 | ---------- | -- |
 | `this MonoBehaviour behaviour` | The behaviour to start the routine on |
 | `CurveAsset curve` | The curve to get the routine from |
@@ -25,8 +23,7 @@ public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
-> _see: CurveAsset.Run(System.Single,System.Single,System.Action{System.Single})
-_| parameters |    |
+| parameters |    |
 | ---------- | -- |
 | `this MonoBehaviour behaviour` | The behaviour to start the routine on |
 | `CurveAsset curve` | The curve to get the routine from |
@@ -39,8 +36,7 @@ public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
-> _see: CurveAsset.Run(System.Action{System.Single},System.Action,System.Action)
-_| parameters |    |
+| parameters |    |
 | ---------- | -- |
 | `this MonoBehaviour behaviour` | The behaviour to start the routine on |
 | `CurveAsset curve` | The curve to get the routine from |
@@ -53,8 +49,7 @@ public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
-> _see: CurveAsset.Run(System.Action{System.Single})
-_| parameters |    |
+| parameters |    |
 | ---------- | -- |
 | `this MonoBehaviour behaviour` | The behaviour to start the routine on |
 | `CurveAsset curve` | The curve to get the routine from |

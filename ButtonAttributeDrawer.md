@@ -2,8 +2,7 @@
 _UModules.Editor.ButtonAttributeDrawer_
 > Property drawer to display a ButtonAttribute
 
-> _see: ButtonAttribute
-_## Fields
+## Fields
 ```C#
 T? buttonPadding
 ```
