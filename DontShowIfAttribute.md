@@ -8,3 +8,19 @@ public string propertyName
 ```
 > The name of the serialized property to check
 
+___Example usage___
+```C#
+using UModules;
+public class Foo : ExtendedBehaviour
+{
+    [SerializeField]
+    private bool useSimpleMode = true;
+
+    [DontShowIf("useSimpleMode")]
+    public float value1;
+
+    [DontShowIf("useSimpleMode")]
+    public int value2, value3, value4;
+}
+
+```
