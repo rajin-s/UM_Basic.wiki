@@ -8,7 +8,7 @@ public string propertyName
 ```
 > The name of the serialized property to check
 
-___Example usage___
+## Example usage
 ```C#
 using UModules;
 public class Foo : ExtendedBehaviour
