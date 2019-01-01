@@ -22,10 +22,11 @@ public bool groupHorizontal
 
 ## Methods
 ```C#
-T? Invoke(UnityEngine.MonoBehaviour)
+T? Invoke(...)
 ```
 > Call SendMessage on a given target with the button's method name
 
 | parameters |    |
 | ---------- | -- |
 | `MonoBehaviour target` | The MonoBehaviour to send the message to |
+

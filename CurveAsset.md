@@ -34,7 +34,7 @@ public float Duration
 
 ## Methods
 ```C#
-public float Evaluate(System.Single,System.Single,System.Single)
+public float Evaluate(...)
 ```
 > Evaluate the curve at the given time with respect to the given scale and duration
 Time is clamped between 0 and duration
@@ -45,9 +45,10 @@ Time is clamped between 0 and duration
 | `float duration` | Inverse scale factor for input time |
 | `float scale` | Scale factor for curve value |
 | _returns_ | scale * curve(t / duration) |
+
 ---
 ```C#
-public float Evaluate(System.Single)
+public float Evaluate(...)
 ```
 > Call Evaluate using the default scale and duration values
 
@@ -55,9 +56,10 @@ public float Evaluate(System.Single)
 | ---------- | -- |
 | `float t` | Input time |
 | _returns_ | scale * curve(t / duration) |
+
 ---
 ```C#
-public float EvaluateUnclamped(System.Single,System.Single,System.Single)
+public float EvaluateUnclamped(...)
 ```
 > Evaluate the curve at the given time with respect to the given scale and duration
 Time is not clamped between 0 and duration
@@ -68,9 +70,10 @@ Time is not clamped between 0 and duration
 | `float duration` | Inverse scale factor for input time |
 | `float scale` | Scale factor for curve value |
 | _returns_ | scale * curve(t / duration) |
+
 ---
 ```C#
-public float EvaluateUnclamped(System.Single)
+public float EvaluateUnclamped(...)
 ```
 > Call EvaluateUnclamped using the default scale and duration values
 
@@ -78,9 +81,10 @@ public float EvaluateUnclamped(System.Single)
 | ---------- | -- |
 | `float t` | Input time |
 | _returns_ | scale * curve(t / duration) |
+
 ---
 ```C#
-public IEnumerator Run(System.Single,System.Single,System.Action{System.Single},System.Action,System.Action)
+public IEnumerator Run(...)
 ```
 > Generate a coroutine that can be run on a MonoBehaviour to evaluate a callback with the curve's value over time, with added actions called before and after evaluation
 
@@ -92,9 +96,10 @@ public IEnumerator Run(System.Single,System.Single,System.Action{System.Single},
 | `Action() onStart` | Action run before curve evaluation begins |
 | `Action() onEnd` | Action run after curve evaluation finishes |
 | _returns_ | The generated routine |
+
 ---
 ```C#
-T? Run(System.Single,System.Single,System.Action{System.Single})
+T? Run(...)
 ```
 > Generate a coroutine that can be run on a MonoBehaviour to evaluate a callback with the curve's value over time
 
@@ -104,9 +109,10 @@ T? Run(System.Single,System.Single,System.Action{System.Single})
 | `float scale` | Scale factor for curve value |
 | `Action(float) callback` | Callback action that takes an input float value |
 | _returns_ | The generated routine |
+
 ---
 ```C#
-T? Run(System.Action{System.Single},System.Action,System.Action)
+T? Run(...)
 ```
 > Generate a coroutine that can be run on a MonoBehaviour to evaluate a callback with the curve's value over time, with added actions called before and after evaluation
 
@@ -116,9 +122,10 @@ T? Run(System.Action{System.Single},System.Action,System.Action)
 | `Action() onStart` | Action run before curve evaluation begins |
 | `Action() onEnd` | Action run after curve evaluation finishes |
 | _returns_ | The generated routine |
+
 ---
 ```C#
-T? Run(System.Action{System.Single})
+T? Run(...)
 ```
 > Generate a coroutine that can be run on a MonoBehaviour to evaluate a callback with the curve's value over time
 
@@ -126,3 +133,4 @@ T? Run(System.Action{System.Single})
 | ---------- | -- |
 | `float callback` | Callback action that takes an input float value |
 | _returns_ | The generated routine |
+

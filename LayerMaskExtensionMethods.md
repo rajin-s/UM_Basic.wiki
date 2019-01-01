@@ -4,7 +4,7 @@ _UModules.LayerMaskExtensionMethods_
 
 ## Methods
 ```C#
-public static bool Test(UnityEngine.LayerMask,System.Int32)
+public static bool Test(...)
 ```
 > Test if a given layer is contained with the given mask
 
@@ -13,3 +13,4 @@ public static bool Test(UnityEngine.LayerMask,System.Int32)
 | `this LayerMask mask` | The mask to test |
 | `int layer` | The subject layer |
 | _returns_ | True if the layer is contained in the mask, false otherwise |
+

@@ -17,46 +17,51 @@ private Action() sendWithoutObject
 
 ## Methods
 ```C#
-public void Subscribe(System.Action{System.Object})
+public void Subscribe(...)
 ```
 > Subscribe to the event with a callback that takes an input parameter
 
 | parameters |    |
 | ---------- | -- |
 | `Action(object) receiverCallback` | The method to be executed when the event is sent |
+
 ---
 ```C#
-public void Unsubscribe(System.Action{System.Object})
+public void Unsubscribe(...)
 ```
 > Unsubscribe a callback that takes an input parameter from the event
 
 | parameters |    |
 | ---------- | -- |
 | `Action(object) receiverCallback` | The method to no longer be executed when the event is sent |
+
 ---
 ```C#
-public void Subscribe(System.Action)
+public void Subscribe(...)
 ```
 > Subscribe to the event with a callback that doesn't take an input parameter
 
 | parameters |    |
 | ---------- | -- |
 | `Action() receiverCallback` | The method to be executed when the event is sent |
+
 ---
 ```C#
-public void Unsubscribe(System.Action)
+public void Unsubscribe(...)
 ```
 > Unsubscribe a callback that doesn't take an input parameter from the event
 
 | parameters |    |
 | ---------- | -- |
 | `Action() receiverCallback` | The method to no longer be executed when the event is sent |
+
 ---
 ```C#
-public void Send(System.Object)
+public void Send(...)
 ```
 > Send the event to execute registered callbacks
 
 | parameters |    |
 | ---------- | -- |
 | `object content` | Optional input parameter to send to subscribers that expect some input |
+

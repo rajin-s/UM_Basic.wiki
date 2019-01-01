@@ -8,6 +8,12 @@ public string propertyName
 ```
 > The name of the serialized property to check
 
+---
+```C#
+public object referenceObject
+```
+> The object to compare the serialized property to
+
 ## Example usage
 ```C#
 using UModules;

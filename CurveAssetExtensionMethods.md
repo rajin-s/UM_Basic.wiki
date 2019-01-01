@@ -4,7 +4,7 @@ _UModules.CurveAssetExtensionMethods_
 
 ## Methods
 ```C#
-public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Single,System.Single,System.Action{System.Single},System.Action,System.Action)
+public static void RunCurve(...)
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
@@ -17,9 +17,10 @@ public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System
 | `Action(float) callback` | Callback action that takes an input float value |
 | `Action() onStart` | Action run before curve evaluation begins |
 | `Action() onEnd` | Action run after curve evaluation finishes |
+
 ---
 ```C#
-public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Single,System.Single,System.Action{System.Single})
+public static void RunCurve(...)
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
@@ -30,9 +31,10 @@ public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System
 | `float duration` | Inverse scale factor for input time |
 | `float scale` | Scale factor for curve value |
 | `Action(float) callback` | Callback action that takes an input float value |
+
 ---
 ```C#
-public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Action{System.Single},System.Action,System.Action)
+public static void RunCurve(...)
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
@@ -43,9 +45,10 @@ public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System
 | `Action(float) callback` | Callback action that takes an input float value |
 | `Action() onStart` | Action run before curve evaluation begins |
 | `Action() onEnd` | Action run after curve evaluation finishes |
+
 ---
 ```C#
-public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System.Action{System.Single})
+public static void RunCurve(...)
 ```
 > Extension method to start a curve's Run routine on a given MonoBehaviour
 
@@ -54,3 +57,4 @@ public static void RunCurve(UnityEngine.MonoBehaviour,UModules.CurveAsset,System
 | `this MonoBehaviour behaviour` | The behaviour to start the routine on |
 | `CurveAsset curve` | The curve to get the routine from |
 | `Action(float) callback` | Callback action that takes an input float value |
+

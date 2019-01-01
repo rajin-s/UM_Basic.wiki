@@ -18,7 +18,7 @@ private float? overrideValue
 
 ## Methods
 ```C#
-public float Set(System.Single)
+public float Set(...)
 ```
 > Override the value set in editor with a new value.
 (Setting value directly changes the serialized object, Set will only change the object's value for a single session.)
@@ -27,9 +27,10 @@ public float Set(System.Single)
 | ---------- | -- |
 | `float newValue` | Override value to store |
 | _returns_ | The new value |
+
 ---
 ```C#
-public static op_Implicit(UModules.FloatAsset)~System.Single
+public static op_Implicit(...)
 ```
 > Implicitly convert a FloatAsset to a float.
 Uses the override value created by Set if it exists, otherwise just the base stored value.
@@ -37,3 +38,4 @@ Uses the override value created by Set if it exists, otherwise just the base sto
 | parameters |    |
 | ---------- | -- |
 | `FloatAsset floatAsset` | The asset to convert |
+
