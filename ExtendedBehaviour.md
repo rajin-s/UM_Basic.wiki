@@ -43,6 +43,7 @@ ___Example usage___
 private BoxCollider _box;
 public BoxCollider Box { get { return Get(_box); } }
 
+
 ```---
 ```C#
 T? GetInChildren&lt;T&gt;(...)
@@ -60,6 +61,7 @@ ___Example usage___
 private BoxCollider _box;
 public BoxCollider Box { get { return GetInChildren(_box); } }
 
+
 ```---
 ```C#
 T? GetInParent&lt;T&gt;(...)
@@ -76,6 +78,7 @@ ___Example usage___
 ```C#
 private BoxCollider _box;
 public BoxCollider Box { get { return GetInParent(_box); } }
+
 
 ```---
 ```C#
